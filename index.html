@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ✨</title>
+    <style>
+        :root {
+            --primary-blue: #3a86ff;
+            --bg-blue: #ebf2ff;
+            --text-dark: #2d3436;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(180deg, #a2c2e8 0%, #ffffff 100%);
+            color: var(--text-dark);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            width: 100%;
+            max-width: 380px;
+            text-align: center;
+            z-index: 10;
+        }
+
+        h1 { color: var(--primary-blue); font-size: 1.5rem; }
+
+        input[type="text"] {
+            width: 85%;
+            padding: 12px;
+            border: 1.5px solid #d1d8e0;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            outline: none;
+            font-size: 1rem;
+            text-align: center;
+        }
+
+        .btn {
+            background: var(--primary-blue);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            margin: 5px;
+            transition: 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .btn:hover { background: #2a6edb; transform: scale(1.05); }
+
+        .hidden { display: none; }
+
+        .message-box {
+            background: #f8faff;
+            padding: 18px;
+            margin-top: 15px;
+            line-height: 1.6;
+            font-size: 1rem;
+            border-radius: 10px;
+            border: 1px solid #e1e8f0;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .emoji {
+            position: fixed;
+            top: -10%;
+            z-index: 1;
+            animation: fall linear forwards;
+            user-select: none;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+
+        .btn-group {
+            display: flex;
+            flex
